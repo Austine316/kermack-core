@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "kermack-core: exact stochastic simulation of compartmental epidemic models written as ODEs"
 version: 1.0.0
-date-released: 2026-11-17
+date-released: 2026-12-06
 license: MIT
 repository-code: "https://github.com/Austine316/kermack-core"
 url: "https://www.kermack.org"
