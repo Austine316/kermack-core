@@ -1,0 +1,19 @@
+{
+  "name": "kermack-core",
+  "version": "1.0.0",
+  "description": "Write compartmental epidemic models as ODEs and simulate the exact individual-based stochastic process, on homogeneous populations or contact networks; the engine behind kermack.org.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Augustine Okolie",
+  "homepage": "https://www.kermack.org",
+  "repository": { "type": "git", "url": "https://github.com/Austine316/kermack-core" },
+  "keywords": ["epidemiology", "epidemic model", "compartmental model", "SIR", "SEIR", "stochastic simulation", "Gillespie", "contact network", "SBML", "mathematical biology"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node tests/run_all.js",
+    "reproduce": "node reproduce/reproduce_paper.js",
+    "example": "node examples/sir.js"
+  },
+  "devDependencies": { "@xmldom/xmldom": "^0.9.0" },
+  "files": ["index.js", "src/", "LICENSE", "README.md", "CITATION.cff"]
+}

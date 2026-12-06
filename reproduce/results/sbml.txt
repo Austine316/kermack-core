@@ -1,0 +1,20 @@
+# Imported from SBML: SIR test model
+# Check units and time scale against the original publication.
+beta = 0.3
+recovery_gamma = 0.1   # local to recovery
+
+N = (S + I + R)
+
+dS/dt = - ((((beta)*(S)*(I)))/N)
+dI/dt = ((((beta)*(S)*(I)))/N) - ((recovery_gamma)*I)
+dR/dt = ((recovery_gamma)*I)
+{ S: 0.999, I: 0.001, R: 0 } [
+  'Counter variable(s) Cumulative removed (they only accumulate events; the simulator reports incidence itself).',
+  "Initial values add up to 1 in the model's units. The simulator runs the model with whole individuals at a suggested population size and rescales the rates (system-size scaling), so the simulation keeps the dynamics of the original equations."
+]
+ok  SBML import: R0 = 3.000
+This is the BioModels catalogue entry for BIOMD0000000977 (title, authors, list of files), not the model itself. Download the SBML file "Sarkar2020.xml" instead: on https://www.ebi.ac.uk/biomodels/BIOMD0000000977 open the Files tab and download the main file, or go directly to https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000977?filename=Sarkar2020.xml.
+ok   BioModels metadata recognised
+This is the BioModels catalogue entry for BIOMD0000000977 (title, authors, list of files), not the model itself. Download the SBML file "Sarkar2020.xml" instead: on https://www.ebi.ac.uk/biomodels/BIOMD0000000977 open the Files tab and download the main file, or go directly to https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000977?filename=Sarkar2020.xml.
+ok   BioModels metadata file recognised
+ok   imported fraction model at N = 150000 (scale-free): max deviation 0.55% of N

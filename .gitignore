@@ -1,0 +1,4 @@
+node_modules/
+generative/data/
+generative/*.npz
+.DS_Store

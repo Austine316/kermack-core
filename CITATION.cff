@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "kermack-core: exact stochastic simulation of compartmental epidemic models written as ODEs"
+version: 1.0.0
+date-released: 2026-11-17
+license: MIT
+repository-code: "https://github.com/Austine316/kermack-core"
+url: "https://www.kermack.org"
+authors:
+  - family-names: Okolie
+    given-names: Augustine
+    email: austinefrank14@gmail.com
+keywords:
+  - epidemiology
+  - compartmental models
+  - stochastic simulation
+  - contact networks
+# After archiving a release on Zenodo, add:
+# doi: 10.5281/zenodo.24334559

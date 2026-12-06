@@ -1,0 +1,22 @@
+random     poisson  <k>=6.08 var=6.20 kmax=17 C=0.001 giant=4991
+ok   Poisson configuration model: mean and variance near 6
+random     negbin   <k>=6.09 var=76.55 kmax=77 C=0.010 giant=3668
+ok   negative binomial: overdispersed
+random     fixed    <k>=6.00 var=0.00 kmax=6 C=0.001 giant=5000
+lattice             <k>=3.94 var=0.06 kmax=4 C=0.000 giant=5000
+ok   von Neumann lattice: degree 4, no triangles
+smallworld          <k>=6.00 var=0.55 kmax=10 C=0.436 giant=5000
+ok   small world keeps high clustering
+spatial    poisson  <k>=6.03 var=5.95 kmax=17 C=0.308 giant=4990
+scalefree           <k>=6.00 var=66.29 kmax=219 C=0.005 giant=5000
+tree       poisson  <k>=2.00 var=2.06 kmax=9 C=0.000 giant=4999
+ok   tree has n-1 edges (or is a forest)
+ok   final size on Poisson network 0.797 vs edge-based theory 0.797 (homogeneous ODE would give 0.94)
+ok   interventions on network: detected 6, traced 6, vaccinated 241
+ok   agent info and ego network agree
+ok   per-contact rate tau = 0.0998 (beta/<k> = 0.1001)
+ok   downstream-only tree: every infector is the parent
+ok   network refuses births and deaths
+ok   random poisson: edge-based ODE peak 514 vs simulation 511, final 3983 vs 3971
+ok   random negbin: edge-based ODE peak 625 vs simulation 629, final 3540 vs 3557
+ok   scalefree : edge-based ODE peak 646 vs simulation 667, final 3606 vs 3751

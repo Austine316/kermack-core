@@ -1,0 +1,66 @@
+{
+  "models": 42,
+  "library": 31,
+  "templates": 11,
+  "within_5_percent": 38,
+  "explained_exceptions": [
+    {
+      "id": "sir-demography",
+      "note": "fade-out",
+      "deviation_percent": 55.44
+    },
+    {
+      "id": "dushoff2004",
+      "note": "fade-out",
+      "deviation_percent": 55.1
+    },
+    {
+      "id": "measles-seasonal",
+      "note": "fade-out",
+      "deviation_percent": 17.79
+    },
+    {
+      "id": "patches2",
+      "note": "importation",
+      "deviation_percent": 8.6
+    }
+  ],
+  "deviation_percent_excluding_exceptions": {
+    "median": 0.83,
+    "min": 0.22,
+    "max": 4.61
+  },
+  "population_sizes": {
+    "min": 20000,
+    "median": 200000,
+    "max": 500000
+  },
+  "scaled_models": [
+    {
+      "id": "esteva1998",
+      "scale": 5
+    },
+    {
+      "id": "hiv-art",
+      "scale": 2
+    },
+    {
+      "id": "template:SEASONAL",
+      "scale": 3
+    }
+  ],
+  "generative": {
+    "train_windows": 27740,
+    "test_windows": 7281,
+    "memorisation_median_nn_rmse": {
+      "countries": {
+        "synthetic_to_train": 0.238,
+        "heldout_to_train": 0.264
+      },
+      "us_states": {
+        "synthetic_to_train": 0.194,
+        "heldout_to_train": 0.186
+      }
+    }
+  }
+}

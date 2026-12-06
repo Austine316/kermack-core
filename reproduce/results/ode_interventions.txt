@@ -1,0 +1,6 @@
+ok   no intervention                simulation  18782   ODE  18791   0.05%
+ok   isolation p=.5 d=2 e=.9        simulation  15449   ODE  15476   0.18%
+ok   isolation instant detection    simulation  13550   ODE  13659   0.79%
+ok   forward tracing q=.7 tau=1     simulation  14595   ODE  14613   0.13%
+ok   lockdown threshold             simulation   9786   ODE   9683   1.07%
+ok   vaccination 200/day            simulation   6318   ODE   6589   4.12%

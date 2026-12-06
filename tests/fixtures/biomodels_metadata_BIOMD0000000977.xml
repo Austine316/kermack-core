@@ -1,0 +1,254 @@
+<Model>
+  <name>Sarkar2020 - SAIR model of COVID-19 transmission with quarantine measures in India</name>
+  <description>In India, 100,340 confirmed cases and 3155 confirmed deaths due to COVID-19 were reported as of May 18, 2020. Due to absence of specific vaccine or therapy, non-pharmacological interventions including so- cial distancing, contact tracing are essential to end the worldwide COVID-19. We propose a mathematical model that predicts the dynamics of COVID-19 in 17 provinces of India and the overall India. A complete scenario is given to demonstrate the estimated pandemic life cycle along with the real data or history to date, which in turn divulges the predicted inflection point and ending phase of SARS-CoV-2. The proposed model monitors the dynamics of six compartments, namely susceptible (S), asymptomatic (A), recovered (R), infected (I), isolated infected ( I q ) and quarantined susceptible ( S q ), collectively expressed SARII q S q . A sensitivity analysis is conducted to determine the robustness of model predictions to parameter values and the sensitive parameters are estimated from the real data on the COVID-19 pandemic in India. Our re- sults reveal that achieving a reduction in the contact rate between uninfected and infected individuals by quarantined the susceptible individuals, can effectively reduce the basic reproduction number. Our model simulations demonstrate that the elimination of ongoing SARS-CoV-2 pandemic is possible by combining the restrictive social distancing and contact tracing. Our predictions are based on real data with reason- able assumptions, whereas the accurate course of epidemic heavily depends on how and when quaran- tine, isolation and precautionary measures are enforced.</description>
+  <format>
+    <name>SBML</name>
+    <identifier>SBML</identifier>
+    <version>L3V1</version>
+  </format>
+  <publication>
+    <type>PubMed ID</type>
+    <accession>32834603</accession>
+    <journal>Chaos, solitons, and fractals</journal>
+    <title>Modeling and forecasting the COVID-19 pandemic in India.</title>
+    <affiliation>Department of Mathematics, Malda College, Malda, West Bengal 732101, India.</affiliation>
+    <synopsis>In India, 100,340 confirmed cases and 3155 confirmed deaths due to COVID-19 were reported as of May 18, 2020. Due to absence of specific vaccine or therapy, non-pharmacological interventions including social distancing, contact tracing are essential to end the worldwide COVID-19. We propose a mathematical model that predicts the dynamics of COVID-19 in 17 provinces of India and the overall India. A complete scenario is given to demonstrate the estimated pandemic life cycle along with the real data or history to date, which in turn divulges the predicted inflection point and ending phase of SARS-CoV-2. The proposed model monitors the dynamics of six compartments, namely susceptible (S), asymptomatic (A), recovered (R), infected (I), isolated infected (&lt;i>I&lt;sub>q&lt;/sub>&lt;/i> ) and quarantined susceptible (&lt;i>S&lt;sub>q&lt;/sub>&lt;/i> ), collectively expressed &lt;i>SARII&lt;sub>q&lt;/sub>S&lt;sub>q&lt;/sub>&lt;/i> . A sensitivity analysis is conducted to determine the robustness of model predictions to parameter values and the sensitive parameters are estimated from the real data on the COVID-19 pandemic in India. Our results reveal that achieving a reduction in the contact rate between uninfected and infected individuals by quarantined the susceptible individuals, can effectively reduce the basic reproduction number. Our model simulations demonstrate that the elimination of ongoing SARS-CoV-2 pandemic is possible by combining the restrictive social distancing and contact tracing. Our predictions are based on real data with reasonable assumptions, whereas the accurate course of epidemic heavily depends on how and when quarantine, isolation and precautionary measures are enforced.</synopsis>
+    <year>2020</year>
+    <month>10</month>
+    <day/>
+    <volume>139</volume>
+    <issue/>
+    <pages>110049</pages>
+    <link>http://identifiers.org/pubmed/32834603</link>
+    <authors>
+      <authors>
+        <name>Kankan Sarkar</name>
+        <institution>Department of Mathematics, Malda College, Malda, West Bengal 732101, India.</institution>
+        <orcid>0000-0002-2777-9611</orcid>
+      </authors>
+      <authors>
+        <name>Subhas Khajanchi</name>
+        <institution>Department of Mathematics, Presidency University, 86/1 College Street, Kolkata 700073, India.</institution>
+        <orcid>0000-0002-6533-1121</orcid>
+      </authors>
+      <authors>
+        <name>Juan J Nieto</name>
+        <institution>Instituto de Matemáticas, Universidade de Santiago de Compostela, Santiago de Compostela, Spain.</institution>
+        <orcid>0000-0001-8202-6578</orcid>
+      </authors>
+    </authors>
+  </publication>
+  <files>
+    <main>
+      <main>
+        <name>Sarkar2020.xml</name>
+        <description>SBML L3V1 representation of SAIR model of COVID-19 transmission with quarantine measures in India</description>
+        <fileSize>66604</fileSize>
+        <mimeType>application/xml</mimeType>
+        <md5sum>37bccb5026c97af246be64ce7db682ce</md5sum>
+        <sha1sum>533fda7d4bbe3d8a24a65bbdae1acd9bf0c3373d</sha1sum>
+        <sha256sum>ff6f524963587660e0348f8e7764730aa91c2eaad185b4288f544cbc4923777a</sha256sum>
+      </main>
+    </main>
+    <additional>
+      <additional>
+        <name>Sarkar2020-biopax2.owl</name>
+        <description>Auto-generated BioPAX (Level 2) file.</description>
+        <fileSize>22493</fileSize>
+        <mimeType>application/rdf+xml</mimeType>
+        <md5sum>54c2b3ec551d123be2d97d6bcd0b1901</md5sum>
+        <sha1sum>203a2949449289d762faeb0eb9a391ac7236d29b</sha1sum>
+        <sha256sum>6316bfd4677fbc84d8005d91e9b95c7d4b641c1a37d27b94379911c3273ed059</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020-biopax3.owl</name>
+        <description>Auto-generated BioPAX (Level 3) file.</description>
+        <fileSize>35758</fileSize>
+        <mimeType>application/rdf+xml</mimeType>
+        <md5sum>9cedc4231a3ae17ce6e613d1345ce615</md5sum>
+        <sha1sum>0842b1371600c5272c2c69ea1e811221708c84c6</sha1sum>
+        <sha256sum>2bedf500445d589cdb0b5b9faba03d9240ac69d3473a1b0d7939063db22d0a5e</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020-matlab.m</name>
+        <description>Auto-generated Matlab file.</description>
+        <fileSize>8687</fileSize>
+        <mimeType>text/x-matlab</mimeType>
+        <md5sum>61f7818c7edadc7f95b905c16ae48d02</md5sum>
+        <sha1sum>3cf1712b1400685dc91bd1a85e9164afb74b4f9f</sha1sum>
+        <sha256sum>91f47bc136f13944d31c0c84b5cf9b4ada430d8d2c7fffafecc8adc19eca3486</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020-octave.m</name>
+        <description>Auto-generated Octave file.</description>
+        <fileSize>8687</fileSize>
+        <mimeType>text/x-matlab</mimeType>
+        <md5sum>ea9d18d06cd382d8203d216566329e0d</md5sum>
+        <sha1sum>cde31cc6fe5cfc43540a34b6e983bf789cddeb47</sha1sum>
+        <sha256sum>b2ab54ce9c98159d9636d0fea9278093ec17cfe6c8f992c0650e9e842cc7ad75</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020.cps</name>
+        <description>COPASI 4.29 (Build 228) file of SAIR model of COVID-19 transmission with quarantine measures in India</description>
+        <fileSize>103305</fileSize>
+        <mimeType>application/xml</mimeType>
+        <md5sum>b5de4f601a613b62ecd84928b3ef5f6d</md5sum>
+        <sha1sum>bf1d3bb82d40cfc560a95d5e06a6562f873922d7</sha1sum>
+        <sha256sum>60922acdf6097c8428e02e39692a73e7da4e3aa6161c55be2256a6b09eab6b79</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020.ode</name>
+        <description>Auto-generated ODE file for XPP.</description>
+        <fileSize>5916</fileSize>
+        <mimeType>text/plain</mimeType>
+        <md5sum>337cbd69080fc5c53086e127c7656339</md5sum>
+        <sha1sum>11fda5670dac48573fe6d8196cef455f4506adc0</sha1sum>
+        <sha256sum>701d155f5ca2af38230e076d8dd92e87a7865f2d6e5bd6fa0f483351039609bd</sha256sum>
+      </additional>
+      <additional>
+        <name>Sarkar2020.sedml</name>
+        <description>SED-ML file of SAIR model of COVID-19 transmission with quarantine measures in India (additionally CRBM-validated and adjusted).</description>
+        <fileSize>23417</fileSize>
+        <mimeType>application/xml</mimeType>
+        <md5sum>881cf8e87daec5aa40bfc194f889a541</md5sum>
+        <sha1sum>1fdf25118040e41c92df85a2c9bd3ceecb9e67a7</sha1sum>
+        <sha256sum>804d65756cca678725abf19fec1be0c1ce40fc6f10fda607827d0d969622c17e</sha256sum>
+      </additional>
+      <additional>
+        <name>curation_image.png</name>
+        <description>Reproduced figure(s) from original curation.</description>
+        <fileSize>91534</fileSize>
+        <mimeType>image/png</mimeType>
+        <md5sum>c85e0b876f199ad71dc9ee2ab287c9d0</md5sum>
+        <sha1sum>127a19c8697332637f823b988d5328aac848bceb</sha1sum>
+        <sha256sum>a0eacb24a817821520b0f3f83fcd982517bf24be5fbb9f33cdc92e56afd52928</sha256sum>
+      </additional>
+      <additional>
+        <name>curation_notes.txt</name>
+        <description>Notes from original curation (describes curation_image).</description>
+        <fileSize>221</fileSize>
+        <mimeType>text/plain</mimeType>
+        <md5sum>e98807262d9cde77013d86e1eac9b480</md5sum>
+        <sha1sum>6a7d9b60e60db47686a8767f5a16eb76c4e1e426</sha1sum>
+        <sha256sum>c78542bc1422c6af98369a98538ef43e4b3cea69a2f659000a040f5b97edc474</sha256sum>
+      </additional>
+      <additional>
+        <name>manifest.xml</name>
+        <description>Auto-generated manifest file for OMEX archives.</description>
+        <fileSize>1411</fileSize>
+        <mimeType>application/xml</mimeType>
+        <md5sum>04fffab53b24f31ccbea91c4bab14bfc</md5sum>
+        <sha1sum>0bf3f4d85c8496c189e6b4da2115053e2847a143</sha1sum>
+        <sha256sum>7fde34abbdb5bf42764653d26197dc8f2dc7b391f87e0cb20b1b006b1d2a0821</sha256sum>
+      </additional>
+      <additional>
+        <name>metadata.rdf</name>
+        <description>Auto-generated annotation metadata file.</description>
+        <fileSize>3226</fileSize>
+        <mimeType>application/rdf+xml</mimeType>
+        <md5sum>1843b36f45fd2a5f240f23f8684155bc</md5sum>
+        <sha1sum>54678c4725d2573a7600b9711b64da004ac135d9</sha1sum>
+        <sha256sum>b252bb3dbb87c3dd495e4e1eadf177e42be96e0caaea48d4e8c3c4a5912a391b</sha256sum>
+      </additional>
+    </additional>
+  </files>
+  <history>
+    <revisions>
+      <revisions>
+        <version>3</version>
+        <submitted>1606741794</submitted>
+        <submitter>Kausthubh Ramachandran</submitter>
+        <comment>Automatically added model identifier BIOMD0000000977</comment>
+      </revisions>
+      <revisions>
+        <version>4</version>
+        <submitted>1724294368</submitted>
+        <submitter>Lucian Smith</submitter>
+        <comment>CRBM-sponsored manual and automated updates.</comment>
+      </revisions>
+    </revisions>
+  </history>
+  <firstPublished>1725285551</firstPublished>
+  <submissionId>MODEL2011300001</submissionId>
+  <publicationId>BIOMD0000000977</publicationId>
+  <modellingApproach>
+    <accession>MAMO_0000028</accession>
+    <name>population model</name>
+    <resource>http://identifiers.org/mamo/MAMO_0000028</resource>
+  </modellingApproach>
+  <curationStatus>CURATED</curationStatus>
+  <modelTags>
+    <modelTags>COVID-19</modelTags>
+  </modelTags>
+  <contributors>
+    <Curator>
+      <name>Lucian Smith</name>
+      <email>lpsmith@uw.edu</email>
+      <role/>
+      <affiliation>University of Washington</affiliation>
+      <orcid>0000-0001-7002-6386</orcid>
+      <external>false</external>
+    </Curator>
+    <Modeller>
+      <name>Kausthubh Ramachandran</name>
+      <email>rkausthubh@gmail.com</email>
+      <role/>
+      <affiliation>EMBL-EBI</affiliation>
+      <orcid>0000-0002-6221-8166</orcid>
+      <external>false</external>
+    </Modeller>
+  </contributors>
+  <vcsIdentifier>aaj</vcsIdentifier>
+  <modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqbiol:hasTaxon</qualifier>
+      <accession>9606</accession>
+      <name>Homo sapiens</name>
+      <resource>Taxonomy</resource>
+      <uri>http://identifiers.org/taxonomy/9606</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqbiol:hasTaxon</qualifier>
+      <accession>2697049</accession>
+      <name>Severe acute respiratory syndrome coronavirus 2</name>
+      <resource>Taxonomy</resource>
+      <uri>http://identifiers.org/taxonomy/2697049</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqbiol:hasProperty</qualifier>
+      <accession>MAMO_0000028</accession>
+      <name>population model</name>
+      <resource>Mathematical Modelling Ontology</resource>
+      <uri>http://identifiers.org/mamo/MAMO_0000028</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqbiol:is</qualifier>
+      <accession>DOID:0080600</accession>
+      <name>COVID-19</name>
+      <resource>
+Human Disease Ontology</resource>
+      <uri>http://identifiers.org/doid/DOID:0080600</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqmodel:isDescribedBy</qualifier>
+      <accession>32834603</accession>
+      <name/>
+      <resource>PubMed</resource>
+      <uri>http://identifiers.org/pubmed/32834603</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqmodel:is</qualifier>
+      <accession>MODEL2011300001</accession>
+      <name/>
+      <resource>BioModels Database</resource>
+      <uri>http://identifiers.org/biomodels.db/MODEL2011300001</uri>
+    </modelLevelAnnotations>
+    <modelLevelAnnotations>
+      <qualifier>bqmodel:is</qualifier>
+      <accession>BIOMD0000000977</accession>
+      <name/>
+      <resource>BioModels Database</resource>
+      <uri>http://identifiers.org/biomodels.db/BIOMD0000000977</uri>
+    </modelLevelAnnotations>
+  </modelLevelAnnotations>
+</Model>
